@@ -89,6 +89,7 @@ Handoff document: what is done, what was decided, what comes next.
 - **Categories**: `servers`. No `keywords` (rule). World-wide (no `countries`).
 - **CI**: `timeout-minutes` added to the jobs of `.github/workflows/ci.yml`
   (a hanging test never holds a runner), as gladys-xen-orchestra.
+- 2026-12-08 — Logo: forbidden; https://www.digitalocean.com/legal/trademark-usage-guidelines: 'Don't use DigitalOcean's logos or designs without our express written permission or except as authorized' (plain-text use of the name only); holder 'DigitalOcean, LLC' read in the guidelines and the footer.
 
 ## Review r1 (2026-11-27)
 

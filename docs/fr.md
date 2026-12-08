@@ -113,3 +113,5 @@ lent (au-delà de 3,5 s). Avec un jeton en lecture, DigitalOcean refuse lui-mêm
 - **« Éteindre : pas encore appliqué »** : l'arrêt propre dépend du système du droplet ; DigitalOcean garantit
   seulement que la demande est transmise. Vérifiez dans le panneau, ou utilisez Forcer l'extinction si vous
   l'avez autorisé.
+
+DigitalOcean et son logo sont des marques de DigitalOcean, LLC. Cette intégration est non officielle, sans lien avec DigitalOcean, LLC ni approuvée par DigitalOcean, LLC.

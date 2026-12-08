@@ -106,3 +106,5 @@ token, DigitalOcean refuses by itself (HTTP 403).
 - **A button answers "token without the droplet:update scope"**: a Read token, on purpose or not.
 - **"Shut down: not applied yet"**: a clean shutdown depends on the system of the droplet; DigitalOcean only makes
   sure the request is issued. Check in the control panel, or use Force power off if you allowed it.
+
+DigitalOcean and its logo are trademarks of DigitalOcean, LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by DigitalOcean, LLC.

@@ -32,3 +32,5 @@ decisions and what comes next.
 
 Apache-2.0 (`LICENSE`). Written from the official documentation of the DigitalOcean API; nothing of it is copied.
 See `THIRD_PARTY_NOTICES.md`.
+
+DigitalOcean and its logo are trademarks of DigitalOcean, LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by DigitalOcean, LLC.
